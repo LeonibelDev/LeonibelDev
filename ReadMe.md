@@ -1,2 +1,0 @@
-## LeonibelDev  
-Backend Developer
